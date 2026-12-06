@@ -10,10 +10,10 @@
 
 <p><a href="https://github.com/LifeAI-Dev/Swift-Speak/releases"><img src="https://img.shields.io/github/v/release/LifeAI-Dev/Swift-Speak?style=flat-square&labelColor=30363d&color=ff8a1f&label=version" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff8a1f?style=flat-square&labelColor=30363d&color=ff8a1f" alt="Windows: 10 | 11"> <img src="https://img.shields.io/badge/works-offline-ff8a1f?style=flat-square&labelColor=30363d&color=ff8a1f" alt="works: offline"> <img src="https://img.shields.io/badge/price-free%20for%20personal%20use-ff8a1f?style=flat-square&labelColor=30363d&color=ff8a1f" alt="price: free for personal use"></p>
 
-<a href="https://lifeai.ovh/swift-speak"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
+<a href="https://lifeailabs.com/swift-speak"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
 <a href="https://ko-fi.com/lifeai"><img src="assets/btn-support.png" height="54" alt="תמכו בנו ב-Ko-fi"></a>
 
-<a href="#כל-מה-שהקלדה-קולית-צריכה-להיות">יכולות</a> · <a href="#שלושה-צעדים-ומדברים">מתחילים</a> · <a href="#דרישות-ופרטים-טכניים">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
+<a href="#למה-swift-speak">יכולות</a> · <a href="#שלושה-צעדים-ומדברים">מתחילים</a> · <a href="#דרישות-מערכת">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
 
 ‏<a href="README.md">English</a> · <b>עברית</b>
 
@@ -36,47 +36,48 @@
 </table>
 </div>
 
-## כל מה שהקלדה קולית צריכה להיות.
+## למה Swift Speak
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/icons/keyboard.svg" width="44" height="44" alt=""><br><b>בכל חלון שאפשר להקליד בו</b><br>מסמכים, דפדפן, צ'אט או עורך קוד. הקלדה ישירה לחלון הפעיל, בלי העתק-הדבק, כולל סימנים ואמוג'י.</td>
-<td width="33%" valign="top"><img src="assets/icons/wifi-off.svg" width="44" height="44" alt=""><br><b>עובד גם בלי אינטרנט</b><br>זיהוי הדיבור רץ על המחשב. בטיסה, ברכבת או ברשת מוגבלת.</td>
+<td width="33%" valign="top"><img src="assets/icons/wifi-off.svg" width="44" height="44" alt=""><br><b>ההקלדה ממשיכה</b><br>זיהוי הדיבור רץ על המחשב. בטיסה, ברכבת או ברשת מוגבלת.</td>
 <td width="33%" valign="top"><img src="assets/icons/globe.svg" width="44" height="44" alt=""><br><b>כ-100 שפות</b><br>זיהוי אוטומטי של השפה, ודיוק גבוה במיוחד בעברית.</td>
+<td width="33%" valign="top"><img src="assets/icons/languages.svg" width="44" height="44" alt=""><br><b>מדברים בעברית. מקבלים אנגלית.</b><br>בוחרים בתפריט שהטקסט יוקלד באנגלית, והתרגום קורה תוך כדי הדיבור, גם הוא על המחשב.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="assets/icons/languages.svg" width="44" height="44" alt=""><br><b>מדברים בעברית. מקבלים אנגלית.</b><br>בוחרים בתפריט שהטקסט יוקלד באנגלית, והתרגום קורה תוך כדי הדיבור, גם הוא על המחשב.</td>
-<td width="33%" valign="top"><img src="assets/icons/audio.svg" width="44" height="44" alt=""><br><b>רק דיבור הופך לטקסט</b><br>רעשי רקע לא נכתבים, ומשפטים שנוצרים משקט מסוננים.</td>
 <td width="33%" valign="top"><img src="assets/icons/target.svg" width="44" height="44" alt=""><br><b>המונחים שלכם, כתובים נכון</b><br>מגדירים מראש שמות ומילים מקצועיות, וההקלדה הקולית כותבת אותם בדיוק כמו שצריך.</td>
+<td width="33%" valign="top"><img src="assets/icons/audio.svg" width="44" height="44" alt=""><br><b>קליק ימני על הקלטה</b><br>בסייר הקבצים: ״תמלל עם Swift Speak״, והקובץ נכנס לתור.</td>
+<td width="33%" valign="top"><img src="assets/icons/type.svg" width="44" height="44" alt=""><br><b>כתוביות לפי הכללים</b><br>SRT, או VTT לאתרים: עד שתי שורות של 42 תווים, עד 7 שניות על המסך, ועברית מימין לשמאל.</td>
 </tr>
 </table>
 
 ## שלושה צעדים, ומדברים.
 
-מורידים את קובץ ההתקנה מ<a href="https://lifeai.ovh/swift-speak"><b>עמוד Swift Speak באתר lifeai.ovh</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
+מורידים את קובץ ההתקנה מ<a href="https://lifeailabs.com/swift-speak"><b>עמוד Swift Speak באתר lifeailabs.com</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center"><h3>1</h3><b>מתקינים</b><br>התקנה אחת לכל מחשב. כרטיס מסך של NVIDIA מזוהה לבד.</td>
-<td width="33%" valign="top" align="center"><h3>2</h3><b>לוחצים</b><br>על <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></span> או על הכפתור הצף. בפעם הראשונה מורד המודל, וזה קורה רק פעם אחת.</td>
+<td width="33%" valign="top" align="center"><h3>2</h3><b>לוחצים על <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></span></b><br>או על הכפתור הצף. בפעם הראשונה מורד המודל, וזה קורה רק פעם אחת.</td>
 <td width="33%" valign="top" align="center"><h3>3</h3><b>מדברים</b><br>הטקסט מוקלד לחלון שבו נמצא הסמן. לחיצה נוספת עוצרת, או שהמיקרופון נסגר לבד אחרי שקט.</td>
 </tr>
 </table>
 
 כל הגרסאות ומה השתנה בכל אחת: <a href="https://github.com/LifeAI-Dev/Swift-Speak/releases">Releases</a>.
 
-## דרישות ופרטים טכניים.
+## דרישות מערכת.
 
 <table>
-<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 10 (גרסה 1809) ומעלה, או Windows 11</td></tr>
-<tr><td width="28%"><b>כרטיס מסך</b></td><td>התקנה אחת לכל מחשב. עם כרטיס מסך של NVIDIA ההאצה יורדת אוטומטית</td></tr>
-<tr><td width="28%"><b>שפות דיבור</b></td><td>כ-100 שפות, עם זיהוי אוטומטי ותרגום לאנגלית</td></tr>
-<tr><td width="28%"><b>תמלול קבצים</b></td><td>שמע: MP3, M4A, AAC, WAV, FLAC, WMA, OGG, OPUS<br>וידאו: MP4, MOV, MKV, WebM, AVI, WMV</td></tr>
-<tr><td width="28%"><b>קובצי תמלול</b></td><td>טקסט (TXT), כתוביות (SRT, VTT) או מסמך Word, עם או בלי חותמות זמן</td></tr>
-<tr><td width="28%"><b>הפעלה</b></td><td>מקש קיצור גלובלי שאפשר לשנות (ברירת המחדל <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></span>), בלחיצה או בלחיצה ממושכת</td></tr>
-<tr><td width="28%"><b>שפת ממשק</b></td><td>עברית ואנגלית, עם ערכה כהה ובהירה</td></tr>
-<tr><td width="28%"><b>אינטרנט</b></td><td>נדרש רק בשימוש הראשון ולבדיקת עדכונים. ההקלדה הקולית והתמלול עובדים בלי חיבור.</td></tr>
+<tr><th></th><th width="36%">מינימום<br><sub>עובדת, עם המתנה</sub></th><th width="36%">מומלץ<br><sub>הטקסט מופיע תוך כדי הדיבור</sub></th></tr>
+<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 10 (1809 ומעלה), 64 ביט</td><td>Windows 11, 64 ביט</td></tr>
+<tr><td width="28%"><b>מעבד</b></td><td>Intel Core i5 דור 8 או AMD Ryzen 5 2600</td><td>Intel Core i5 דור 12 או AMD Ryzen 5 5600</td></tr>
+<tr><td width="28%"><b>זיכרון</b></td><td>8GB RAM</td><td>8GB RAM</td></tr>
+<tr><td width="28%"><b>כרטיס מסך</b></td><td>לא נדרש</td><td>NVIDIA GeForce GTX 1650 (4GB)</td></tr>
+<tr><td width="28%"><b>אחסון</b></td><td>2GB פנויים</td><td>3GB פנויים</td></tr>
+<tr><td><b>מה לצפות</b></td><td>הטקסט מופיע באיחור: משפט של 15 שניות מוקלד אחרי כ-18 שניות.</td><td>הטקסט מופיע תוך כדי הדיבור, וכל משפט נסגר תוך כשנייה.</td></tr>
 </table>
+
+<sub>הזיכרון כולל גם את מה ש-Windows עצמו צורך. הנתונים נמדדו על התוכנה עצמה.</sub>
 
 ## שאלות נפוצות
 
@@ -92,7 +93,7 @@
 <summary><b>איך עושים הקלדה קולית במחשב?</b></summary>
 <br>
 
-עם Swift Speak מתקינים את התוכנה ב-Windows 10 או 11, מעמידים את הסמן בכל מקום שאפשר להקליד בו, לוחצים Ctrl+Alt+D ומדברים. הטקסט מופיע תוך כדי הדיבור. לוחצים שוב כדי לעצור, או מחזיקים את המקש לחוץ רק בזמן שמדברים.
+עם Swift Speak מתקינים את התוכנה ב-Windows 10 או 11, מעמידים את הסמן בכל מקום שאפשר להקליד בו, לוחצים <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd></span> ומדברים. הטקסט מופיע תוך כדי הדיבור. לוחצים שוב כדי לעצור, או מחזיקים את המקש לחוץ רק בזמן שמדברים.
 
 </details>
 
@@ -100,7 +101,7 @@
 <summary><b>האם Swift Speak חינמית?</b></summary>
 <br>
 
-כן. Swift Speak חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeai.ovh/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
+כן. Swift Speak חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeailabs.com/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
 
 </details>
 
@@ -140,7 +141,7 @@
 <summary><b>האם ההקלטות שלי נשלחות לאינטרנט?</b></summary>
 <br>
 
-לא. Swift Speak מזהה את הדיבור על המחשב עצמו, ולכן ההקלדה הקולית ותמלול הקבצים עובדים גם בלי חיבור לאינטרנט. התוכנה מתחברת לרשת רק בשימוש הראשון, להורדת הרכיבים, ולבדיקת עדכונים. הפרטים המלאים ב<a href="https://lifeai.ovh/privacy">מדיניות הפרטיות</a>.
+לא. Swift Speak מזהה את הדיבור על המחשב עצמו, ולכן ההקלדה הקולית ותמלול הקבצים עובדים גם בלי חיבור לאינטרנט. התוכנה מתחברת לרשת רק בשימוש הראשון, להורדת הרכיבים, ולבדיקת עדכונים. הפרטים המלאים ב<a href="https://lifeailabs.com/privacy">מדיניות הפרטיות</a>.
 
 </details>
 
@@ -148,7 +149,7 @@
 <summary><b>צריך כרטיס מסך חזק?</b></summary>
 <br>
 
-לא חובה. Swift Speak רצה על המעבד ועובדת מצוין על כל מחשב, אבל ייתכן שתורגש השהיה קלה עד שהטקסט מופיע. כשיש כרטיס מסך של NVIDIA, התוכנה מזהה אותו ומורידה לבד את רכיב ההאצה, והטקסט מופיע כמעט מיד.
+לא חובה, אבל מומלץ. בלי כרטיס מסך Swift Speak רצה על המעבד, והטקסט מופיע באיחור: במחשב עם Intel Core i5 דור 8, משפט של 15 שניות מוקלד אחרי כ-18 שניות. כשיש כרטיס מסך של NVIDIA, התוכנה מזהה אותו ומורידה לבד את רכיב ההאצה, והטקסט מופיע תוך כדי הדיבור.
 
 </details>
 
@@ -202,7 +203,7 @@
 
 ## על המאגר הזה
 
-במאגר הזה מתפרסמים קובצי ההתקנה של Swift Speak. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/Swift-Speak/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeai.ovh/swift-speak">lifeai.ovh</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
+במאגר הזה מתפרסמים קובצי ההתקנה של Swift Speak. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/Swift-Speak/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeailabs.com/swift-speak">lifeailabs.com</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
 
 ## משוב ותמיכה
 
@@ -210,22 +211,22 @@
 <tr>
 <td width="33%" valign="top"><img src="assets/icons/alert.svg" width="44" height="44" alt=""><br><b>מצאתם תקלה?</b><br><a href="https://github.com/LifeAI-Dev/Swift-Speak/issues/new?template=bug_report.yml">פתחו דיווח על תקלה</a></td>
 <td width="33%" valign="top"><img src="assets/icons/sparkles.svg" width="44" height="44" alt=""><br><b>יש לכם רעיון?</b><br><a href="https://github.com/LifeAI-Dev/Swift-Speak/issues/new?template=feature_request.yml">הציעו יכולת חדשה</a></td>
-<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeai.ovh">contact@lifeai.ovh</a></td>
+<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeailabs.com">contact@lifeailabs.com</a></td>
 </tr>
 </table>
 
 ## רישיון
 
-‏Swift Speak חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeai.ovh/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
+‏Swift Speak חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeailabs.com/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
 
-<a href="https://lifeai.ovh/terms">תנאי שימוש</a> · <a href="https://lifeai.ovh/privacy">מדיניות פרטיות</a>
+<a href="https://lifeailabs.com/terms">תנאי שימוש</a> · <a href="https://lifeailabs.com/privacy">מדיניות פרטיות</a>
 
 ## עוד מבית LifeAi
 
 <table>
-<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>תרגום מסך ומסמכים ל-Windows</td><td><a href="https://lifeai.ovh/snap-translate">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/searchable.png" width="44" alt=""></td><td><b>SearchAble</b><br>חיפוש קבצים במחשב לפי תוכן ומשמעות</td><td><a href="https://lifeai.ovh/searchable">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeai.ovh/drivelog">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>תרגום מסך ומסמכים ל-Windows</td><td><a href="https://lifeailabs.com/snap-translate">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/searchable.png" width="44" alt=""></td><td><b>SearchAble</b><br>חיפוש קבצים במחשב לפי תוכן ומשמעות</td><td><a href="https://lifeailabs.com/searchable">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeailabs.com/drivelog">לאתר</a></td></tr>
 </table>
 
 <br>
@@ -238,7 +239,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifeai-dark.png"><img src="assets/lifeai-light.png" width="72" alt="LifeAi"></picture>
 
-<sub>נבנה על ידי <a href="https://lifeai.ovh/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
+<sub>נבנה על ידי <a href="https://lifeailabs.com/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
 
 </div>
 

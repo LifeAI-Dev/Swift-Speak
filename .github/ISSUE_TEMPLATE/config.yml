@@ -3,8 +3,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions and answers · שאלות נפוצות
-    url: https://lifeai.ovh/en/swift-speak#faq
+    url: https://lifeailabs.com/en/swift-speak#faq
     about: How Swift Speak works, languages, models and privacy. In Hebrew too.
   - name: Contact us · יצירת קשר
-    url: https://lifeai.ovh/en/contact
-    about: Anything that isn't a bug or an idea, or a commercial license. Or write to contact@lifeai.ovh
+    url: https://lifeailabs.com/en/contact
+    about: Anything that isn't a bug or an idea, or a commercial license. Or write to contact@lifeailabs.com
