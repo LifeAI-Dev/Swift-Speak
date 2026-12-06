@@ -20,9 +20,15 @@ on:
   release:
     types: [published, released, prereleased, edited, deleted, unpublished]
 
+# The run's own GITHUB_TOKEN gets no rights here: the website is reached with SITE_DISPATCH_TOKEN alone,
+# so nothing in this run can change the repo, its releases or the installers attached to them.
+permissions: {}
+
 jobs:
   notify:
     runs-on: ubuntu-latest
+    # a run takes seconds, about two and a half minutes with every retry; a stuck one stops here
+    timeout-minutes: 5
     steps:
       - name: Ask the website to refresh its download links
         env:
